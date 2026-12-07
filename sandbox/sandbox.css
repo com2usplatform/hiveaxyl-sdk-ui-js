@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  background: #111c2f;
+  color: #edf3ff;
+  font:
+    400 16px/1.5 'Noto Sans',
+    'Noto Sans KR',
+    system-ui,
+    sans-serif;
+}
+
+.sandbox {
+  max-inline-size: 720px;
+  margin-inline: auto;
+  padding: 32px 16px;
+}
+
+.sandbox-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block: 16px;
+}
+
+.sandbox button,
+.sandbox select {
+  padding: 8px 16px;
+  border: 1px solid #5b616e;
+  border-radius: 999px;
+  background: #16181c;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+}
+
+.sandbox button:disabled {
+  color: #a8acb3;
+}
+
+.sandbox pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

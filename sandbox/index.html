@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Hive Axyl UI Kit Sandbox</title>
+    <link rel="stylesheet" href="../ui-kit/common/common.css" />
+    <link rel="stylesheet" href="../ui-kit/login/login.css" />
+    <link rel="stylesheet" href="../ui-kit/username-login/username-login.css" />
+    <link rel="stylesheet" href="../ui-kit/password-change/password-change.css" />
+    <link rel="stylesheet" href="../ui-kit/account/account.css" />
+    <link rel="stylesheet" href="./sandbox.css" />
+    <script type="module" src="./sandbox.js"></script>
+  </head>
+  <body>
+    <main class="sandbox">
+      <h1>Hive Axyl UI Kit</h1>
+      <p>Try the screens with sample data. Use sample credentials.</p>
+      <p>
+        Serve the repository root over HTTP to use this page. Opened from a file, the buttons do
+        nothing.
+      </p>
+      <div class="sandbox-options">
+        <label
+          >Screen language
+          <select id="language">
+            <option value="en">English</option>
+            <option value="ko">Korean</option>
+            <option value="ar">Arabic</option>
+          </select></label
+        >
+        <label
+          >Screen theme
+          <select id="theme">
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select></label
+        >
+        <label
+          >Login card
+          <select id="card">
+            <option value="on">Card</option>
+            <option value="off">No card (card: false)</option>
+          </select></label
+        >
+        <label
+          >Motion
+          <select id="motion">
+            <option value="on">On</option>
+            <option value="off">Off (motion: false)</option>
+          </select></label
+        >
+        <label
+          >Form response
+          <select id="response">
+            <option value="success">Success</option>
+            <option value="invalid">Invalid credentials</option>
+            <option value="temporary-error">Temporary error</option>
+            <option value="network-error">Network error</option>
+          </select></label
+        >
+      </div>
+      <div class="sandbox-options">
+        <button type="button" data-screen="login">Login</button>
+        <button type="button" data-screen="username-login">Username login</button>
+        <button type="button" data-screen="password-change">Password change</button>
+        <button type="button" data-screen="account">Account</button>
+      </div>
+      <div class="sandbox-options">
+        <button type="button" data-screen="notice">Account link conflict</button>
+        <button type="button" data-screen="external">Open in a browser</button>
+        <button type="button" data-screen="guest-login">Guest sign-in</button>
+        <button type="button" data-screen="guest-account">Guest account</button>
+        <button type="button" data-screen="signed-out">Signed out</button>
+        <button type="button" data-screen="pending">Provider sign-in progress</button>
+      </div>
+      <h2>Events</h2>
+      <pre id="events" role="log" aria-label="Events"></pre>
+    </main>
+  </body>
+</html>
